@@ -50,3 +50,4 @@ echo "You guessed it in $NUMBER_OF_GUESSES tries. The secret number was $SECRET_
 
 # Save result to database
 $PSQL "INSERT INTO games(username, guesses) VALUES('$USERNAME', $NUMBER_OF_GUESSES)" > /dev/null
+
